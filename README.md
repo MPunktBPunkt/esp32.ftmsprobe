@@ -179,6 +179,13 @@ pio run -e probe-s3       # ESP32-S3
 python3 tools/ftms.py     # Selbsttest des Codecs, ohne Hardware
 ```
 
+Web-UI liegt in `web/index.html`; `tools/pack_ui.py` erzeugt `include/UiPagesGz.h`
+(gzip PROGMEM). PlatformIO ruft das vor dem Build automatisch auf
+(`tools/pio_pack_ui.py`).
+
+**Firmware v0.1.5** — esp-hub Stufe A/B: `HardwareInfo`/`CpuLoad`, gzip Web-UI,
+Hub-Umbenennung per Heartbeat (`reply.name` → NVS).
+
 NimBLE ist auf 1.4.x gepinnt: gleiche API wie `esp32.heartrate`, damit der Code
 unveraendert nach `esp32.ergo` wandern kann. `CONFIG_BT_NIMBLE_MAX_CONNECTIONS=3`
 prueft das Verbindungsbudget aus §14 gleich mit; die Peripheral-Rolle bleibt

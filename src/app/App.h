@@ -7,10 +7,14 @@
 #include "ble/ProbeLog.h"
 #include "core/ConfigStore.h"
 #include "core/HubClient.h"
+#include "esphub/CpuLoad.h"
+#include "esphub/HardwareInfo.h"
 
 class App {
 public:
     static App& instance();
+
+    HardwareInfo hwInfo;
 
     ConfigStore config;
     HubClient hub;
