@@ -1,5 +1,10 @@
 # esp32.ftmsprobe
 
+![Version](https://img.shields.io/badge/version-0.1.5-blue)
+
+
+`MPunktBPunkt ESP32 · HUB NODE`
+
 Fernsteuerbarer GATT-Explorer am Ergometer. Die Sonde funkt, die Cursor-CLI im
 Debian-LXC fuehrt Protokoll: sie faehrt die vier Schritte aus der BLE-Scan-
 Checkliste per HTTP ab und legt Rohbytes plus ausgefuellten Bericht in
@@ -196,3 +201,24 @@ Die GATT-Aufrufe sind synchron: die HTTP-Antwort traegt das Ergebnis. Das
 blockiert den Webserver fuer die Dauer der Operation und ist fuer ein
 Laborwerkzeug die richtige Semantik — das Skript will wissen, was das Geraet
 geantwortet hat. Notifies laufen davon unabhaengig in den Ringpuffer.
+
+
+## Technical Evidence
+
+Investigation, validation and evidence:
+[MPunktBPunkt/technology-audit — esp32-ftmsprobe](https://github.com/MPunktBPunkt/technology-audit/tree/main/projects/esp32-ftmsprobe).
+
+The audit holds facts, lab evidence, limits, procedures and open questions.
+
+## Releases
+
+Version history: [GitHub Releases](https://github.com/MPunktBPunkt/esp32.ftmsprobe/releases).
+
+Current version: **0.1.5**
+## License & Support
+
+See repository for licensing details.
+
+If this project is useful, you can support development:
+
+[![Donate](https://img.shields.io/badge/Donate-PayPal-00457C.svg?logo=paypal)](https://www.paypal.com/donate/?business=martin%40bchmnn.de&currency_code=EUR)
